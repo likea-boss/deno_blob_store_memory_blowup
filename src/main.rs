@@ -7,7 +7,7 @@ mod extentions;
 mod internals;
 
 const HEAP_SIZE: usize = 64 * 1024 * 1024; // 64MB
-const TIMEOUT: u64 = 10000; // 10 seconds in milliseconds
+const TIMEOUT: u64 = 30000; // 10 seconds in milliseconds
 
 #[cfg(target_os = "macos")]
 fn get_footprint(pid: u32) -> Option<String> {
