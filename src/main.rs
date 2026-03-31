@@ -45,7 +45,7 @@ fn main() {
     };
 
     let blob_store = std::sync::Arc::new(
-        deno_web::BlobStore::default(), // internals::LoggedBlobStore::new()
+        deno_web::BlobStore::default(),
     );
 
     let mut runtime = JsRuntime::new(RuntimeOptions {
